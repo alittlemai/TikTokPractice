@@ -31,12 +31,13 @@
             android:textColor="#FFFFFF"
             android:textSize="13sp"
             android:textStyle="bold"
-            android:background="@android:color/black"/>
+            android:background="#333333"/>
         <!-- 底部用户+点赞栏 -->
         <RelativeLayout
             android:layout_width="match_parent"
             android:layout_height="50dp"
-            android:layout_below="@id/tv_experience_title">
+            android:layout_below="@id/tv_experience_title"
+            android:background="#333333">
             <!-- 用户头像 -->
             <ImageView
                 android:id="@+id/iv_user_avatar"

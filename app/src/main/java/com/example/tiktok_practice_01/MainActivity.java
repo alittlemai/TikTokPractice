@@ -110,8 +110,10 @@ public class MainActivity extends AppCompatActivity implements ExperienceAdapter
             new Handler(Looper.getMainLooper()).postDelayed(() -> {
                 experienceCards.clear();
                 currentPage = 1;
-                List<ExperienceCard> newData = MockData.generateData(currentPage);
-                experienceCards.addAll(newData);
+                List<ExperienceCard> newData1 = MockData.generateData(currentPage);
+                List<ExperienceCard> newData2 = MockData.generateData(++currentPage);
+                experienceCards.addAll(newData1);
+                experienceCards.addAll(newData2);
                 experienceAdapter.notifyDataSetChanged();
                 swipeRefresh.setRefreshing(false); //停止刷新动画
                 Toast.makeText(this, "刷新成功", Toast.LENGTH_SHORT).show();
